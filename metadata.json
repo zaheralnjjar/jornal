@@ -1,0 +1,7 @@
+{
+  "name": "Yawmiyat - Mood Journal",
+  "description": "A rich Arabic mood journal with location mapping, advanced text editing, and mood tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

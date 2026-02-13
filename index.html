@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>يومياتي - Mood Journal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+      body {
+        font-family: 'Cairo', sans-serif;
+        background-color: #f8fafc;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8; 
+      }
+      .font-amiri { font-family: 'Amiri', serif; }
+      .font-tajawal { font-family: 'Tajawal', sans-serif; }
+      .font-cairo { font-family: 'Cairo', sans-serif; }
+      
+      /* Rich Text Editor Content */
+      .editor-content:focus {
+        outline: none;
+      }
+      .editor-content blockquote {
+        border-right: 4px solid #cbd5e1;
+        padding-right: 1rem;
+        color: #64748b;
+        font-style: italic;
+      }
+      
+      /* Resizable Box Logic */
+      .resizable-box {
+        resize: both; /* Enables resizing handle */
+        overflow: hidden; /* Required for resize to work */
+        display: inline-block;
+        border: 1px dashed #e2e8f0;
+        border-radius: 12px;
+        padding: 4px;
+        vertical-align: top;
+        margin: 8px;
+        max-width: 100%;
+        min-width: 50px;
+        min-height: 50px;
+        transition: border-color 0.2s;
+        box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+      }
+      
+      .resizable-box:hover, .resizable-box:focus-within {
+        border-color: #3b82f6; /* Blue border when interacting */
+        border-style: solid;
+      }
+
+      .resizable-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+        display: block;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "date-fns/": "https://esm.sh/date-fns@^4.1.0/",
+    "date-fns": "https://esm.sh/date-fns@^4.1.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "uuid": "https://esm.sh/uuid@^13.0.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2.39.3"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
